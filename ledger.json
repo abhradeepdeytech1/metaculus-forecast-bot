@@ -6242,13 +6242,12 @@
       "charged": 0,
       "day": "2026-11-28",
       "days": [
-        "2026-11-28",
-        "2026-11-29"
+        "2026-11-28"
       ],
       "kind": "asknews:news knowledge",
       "question": "live:47016",
       "reserved": 0,
-      "status": "pending"
+      "status": "ceiling"
     },
     "b3162575664340b08dc1e32e88a1f928": {
       "charged": 5676,
