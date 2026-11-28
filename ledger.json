@@ -6238,6 +6238,18 @@
       "reserved": 0,
       "status": "ceiling"
     },
+    "b2c3a1ec83824143b06da89d2de21dd6": {
+      "charged": 0,
+      "day": "2026-11-28",
+      "days": [
+        "2026-11-28",
+        "2026-11-29"
+      ],
+      "kind": "asknews:news knowledge",
+      "question": "live:47016",
+      "reserved": 0,
+      "status": "pending"
+    },
     "b3162575664340b08dc1e32e88a1f928": {
       "charged": 5676,
       "day": "2026-11-02",
