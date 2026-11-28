@@ -8010,16 +8010,15 @@
       "status": "known"
     },
     "e2bf13f1da5c47b284161cbb6c97ef98": {
-      "charged": 189485,
+      "charged": 11345,
       "day": "2026-11-28",
       "days": [
-        "2026-11-28",
-        "2026-11-29"
+        "2026-11-28"
       ],
       "kind": "anthropic:claude-opus-5-5",
       "question": "live:47016",
       "reserved": 189485,
-      "status": "pending"
+      "status": "known"
     },
     "e2d44a97f53c4aaf8994fb9449f8e1f9": {
       "charged": 5314,
