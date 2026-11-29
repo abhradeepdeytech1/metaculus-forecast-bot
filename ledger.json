@@ -2003,16 +2003,15 @@
       "status": "known"
     },
     "348f71d2580e48729a81e80a003664a7": {
-      "charged": 93213,
+      "charged": 22458,
       "day": "2026-11-29",
       "days": [
-        "2026-11-29",
-        "2026-11-30"
+        "2026-11-29"
       ],
       "kind": "anthropic:claude-sonnet-5-5",
       "question": "live:47020",
       "reserved": 93213,
-      "status": "pending"
+      "status": "known"
     },
     "34a1dd8d438d41c78b1d9c49ab940187": {
       "charged": 15036,
