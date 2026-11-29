@@ -2245,16 +2245,15 @@
       "status": "known"
     },
     "3aea98ee9116420b897a85caa40165f8": {
-      "charged": 186425,
+      "charged": 44976,
       "day": "2026-11-29",
       "days": [
-        "2026-11-29",
-        "2026-11-30"
+        "2026-11-29"
       ],
       "kind": "anthropic:claude-opus-5-5",
       "question": "live:47020",
       "reserved": 186425,
-      "status": "pending"
+      "status": "known"
     },
     "3b077bced21c4be2a6d7a6d00b5427a7": {
       "charged": 22446,
