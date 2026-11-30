@@ -8871,13 +8871,12 @@
       "charged": 0,
       "day": "2026-11-30",
       "days": [
-        "2026-11-30",
-        "2026-12-01"
+        "2026-11-30"
       ],
       "kind": "asknews:latest news",
       "question": "live:47105",
       "reserved": 0,
-      "status": "pending"
+      "status": "ceiling"
     },
     "fa24bc508292422c90a4ea5dfebf4be5": {
       "charged": 8651,
