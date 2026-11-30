@@ -9675,6 +9675,12 @@
       "attempts": 1,
       "day": "2026-11-29",
       "status": "submitted"
+    },
+    "live:47105": {
+      "at": "2026-11-30T23:44:56+00:00",
+      "attempts": 1,
+      "day": "2026-11-30",
+      "status": "claimed"
     }
   },
   "version": 1
