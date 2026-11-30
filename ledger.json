@@ -675,13 +675,12 @@
       "charged": 0,
       "day": "2026-11-30",
       "days": [
-        "2026-11-30",
-        "2026-12-01"
+        "2026-11-30"
       ],
       "kind": "asknews:news knowledge",
       "question": "live:47107",
       "reserved": 0,
-      "status": "pending"
+      "status": "ceiling"
     },
     "12b1b8a4f99d4152b53e5e5ad5f42665": {
       "charged": 6594,
