@@ -6264,13 +6264,12 @@
       "charged": 0,
       "day": "2026-11-30",
       "days": [
-        "2026-11-30",
-        "2026-12-01"
+        "2026-11-30"
       ],
       "kind": "asknews:latest news",
       "question": "live:47106",
       "reserved": 0,
-      "status": "pending"
+      "status": "ceiling"
     },
     "aebdf49b06a24a06b4fa4756a6f0c6db": {
       "charged": 6795,
