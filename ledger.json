@@ -4324,6 +4324,18 @@
       "reserved": 0,
       "status": "ceiling"
     },
+    "7871937b444b4a41b8c92efabd2ae6fa": {
+      "charged": 0,
+      "day": "2026-11-30",
+      "days": [
+        "2026-11-30",
+        "2026-12-01"
+      ],
+      "kind": "asknews:news knowledge",
+      "question": "live:47105",
+      "reserved": 0,
+      "status": "pending"
+    },
     "7871dbb03d3640d990806bd34625a885": {
       "charged": 0,
       "day": "2026-11-16",
