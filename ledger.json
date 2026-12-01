@@ -10145,6 +10145,12 @@
       "attempts": 1,
       "day": "2026-12-01",
       "status": "submitted"
+    },
+    "live:47144": {
+      "at": "2026-12-01T12:21:10+00:00",
+      "attempts": 1,
+      "day": "2026-12-01",
+      "status": "claimed"
     }
   },
   "version": 1
