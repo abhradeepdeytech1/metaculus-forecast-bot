@@ -9146,13 +9146,12 @@
       "charged": 0,
       "day": "2026-12-01",
       "days": [
-        "2026-12-01",
-        "2026-12-02"
+        "2026-12-01"
       ],
       "kind": "asknews:latest news",
       "question": "live:47144",
       "reserved": 0,
-      "status": "pending"
+      "status": "ceiling"
     },
     "f4214f895ce54e49a955ecc20192c646": {
       "charged": 0,
