@@ -2762,16 +2762,15 @@
       "status": "known"
     },
     "4572efe27f2a4aeba0bd354da31319de": {
-      "charged": 105175,
+      "charged": 5832,
       "day": "2026-12-01",
       "days": [
-        "2026-12-01",
-        "2026-12-02"
+        "2026-12-01"
       ],
       "kind": "anthropic:claude-sonnet-5-5",
       "question": "live:47140",
       "reserved": 105175,
-      "status": "pending"
+      "status": "known"
     },
     "45b374aa76f942bd9d5b175cc4893735": {
       "charged": 6371,
