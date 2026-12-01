@@ -5802,13 +5802,12 @@
       "charged": 0,
       "day": "2026-12-01",
       "days": [
-        "2026-12-01",
-        "2026-12-02"
+        "2026-12-01"
       ],
       "kind": "asknews:news knowledge",
       "question": "live:47144",
       "reserved": 0,
-      "status": "pending"
+      "status": "ceiling"
     },
     "9ae7135829c44d499f90299da225b1cd": {
       "charged": 5381,
