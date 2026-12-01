@@ -4405,13 +4405,12 @@
       "charged": 0,
       "day": "2026-12-01",
       "days": [
-        "2026-12-01",
-        "2026-12-02"
+        "2026-12-01"
       ],
       "kind": "asknews:latest news",
       "question": "live:47140",
       "reserved": 0,
-      "status": "pending"
+      "status": "ceiling"
     },
     "75da9087c2d342d0b904de17cf88cbe0": {
       "charged": 5749,
