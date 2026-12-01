@@ -4401,6 +4401,18 @@
       "reserved": 212490,
       "status": "known"
     },
+    "75bdf611888a4662ae56e329567a313a": {
+      "charged": 0,
+      "day": "2026-12-01",
+      "days": [
+        "2026-12-01",
+        "2026-12-02"
+      ],
+      "kind": "asknews:latest news",
+      "question": "live:47140",
+      "reserved": 0,
+      "status": "pending"
+    },
     "75da9087c2d342d0b904de17cf88cbe0": {
       "charged": 5749,
       "day": "2026-10-29",
