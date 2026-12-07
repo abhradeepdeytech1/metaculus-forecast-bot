@@ -8340,16 +8340,15 @@
       "status": "ceiling"
     },
     "dc79d279f1be4bfc9b711c105143ade1": {
-      "charged": 184350,
+      "charged": 41276,
       "day": "2026-12-07",
       "days": [
-        "2026-12-07",
-        "2026-12-08"
+        "2026-12-07"
       ],
       "kind": "anthropic:claude-opus-5-5",
       "question": "live:47081",
       "reserved": 184350,
-      "status": "pending"
+      "status": "known"
     },
     "dc87f4d4fb264c88b2ab9d57dddbee1b": {
       "charged": 23791,
