@@ -4380,16 +4380,15 @@
       "status": "known"
     },
     "70df4e161678414990203ffed2f98c2b": {
-      "charged": 184380,
+      "charged": 9708,
       "day": "2026-12-07",
       "days": [
-        "2026-12-07",
-        "2026-12-08"
+        "2026-12-07"
       ],
       "kind": "anthropic:claude-opus-5-5",
       "question": "live:47081",
       "reserved": 184380,
-      "status": "pending"
+      "status": "known"
     },
     "70fec81ba7c5417396ecca3885f628d0": {
       "charged": 4847,
