@@ -10432,7 +10432,7 @@
       "at": "2026-12-10T02:53:42+00:00",
       "attempts": 1,
       "day": "2026-12-10",
-      "status": "claimed"
+      "status": "failed_before_submit"
     }
   },
   "version": 1
