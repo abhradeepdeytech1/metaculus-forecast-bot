@@ -10333,6 +10333,12 @@
       "attempts": 1,
       "day": "2026-12-01",
       "status": "submitted"
+    },
+    "live:47189": {
+      "at": "2026-12-10T02:53:42+00:00",
+      "attempts": 1,
+      "day": "2026-12-10",
+      "status": "claimed"
     }
   },
   "version": 1
