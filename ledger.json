@@ -7979,13 +7979,12 @@
       "charged": 0,
       "day": "2026-12-14",
       "days": [
-        "2026-12-14",
-        "2026-12-15"
+        "2026-12-14"
       ],
       "kind": "asknews:news knowledge",
       "question": "live:47333",
       "reserved": 0,
-      "status": "pending"
+      "status": "ceiling"
     },
     "cb7eac9916ba4f8a9df139b4d43ec61b": {
       "charged": 26453,
