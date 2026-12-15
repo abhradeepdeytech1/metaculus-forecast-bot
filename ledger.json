@@ -9263,13 +9263,12 @@
       "charged": 0,
       "day": "2026-12-15",
       "days": [
-        "2026-12-15",
-        "2026-12-16"
+        "2026-12-15"
       ],
       "kind": "asknews:latest news",
       "question": "live:47359",
       "reserved": 0,
-      "status": "pending"
+      "status": "ceiling"
     },
     "ec7f97eba1a74cd79d90c8af14d10d1d": {
       "charged": 0,
