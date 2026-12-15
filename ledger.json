@@ -6644,13 +6644,12 @@
       "charged": 0,
       "day": "2026-12-15",
       "days": [
-        "2026-12-15",
-        "2026-12-16"
+        "2026-12-15"
       ],
       "kind": "asknews:latest news",
       "question": "live:47204",
       "reserved": 0,
-      "status": "pending"
+      "status": "ceiling"
     },
     "a8691efc5cba4bb4922cfaf9e0810bc1": {
       "charged": 6594,
