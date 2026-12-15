@@ -9264,6 +9264,18 @@
       "reserved": 0,
       "status": "ceiling"
     },
+    "e9165b8ae547407b8a292d8999717780": {
+      "charged": 0,
+      "day": "2026-12-15",
+      "days": [
+        "2026-12-15",
+        "2026-12-16"
+      ],
+      "kind": "asknews:news knowledge",
+      "question": "live:47204",
+      "reserved": 0,
+      "status": "pending"
+    },
     "e931a3b2cf8a46d8a1ac7cbdfe6e87a5": {
       "charged": 46221,
       "day": "2026-11-02",
