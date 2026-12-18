@@ -4330,6 +4330,18 @@
       "reserved": 89055,
       "status": "known"
     },
+    "68e4587d7e7641d990b7da04912ac7ea": {
+      "charged": 0,
+      "day": "2026-12-18",
+      "days": [
+        "2026-12-18",
+        "2026-12-19"
+      ],
+      "kind": "asknews:latest news",
+      "question": "live:47420",
+      "reserved": 0,
+      "status": "pending"
+    },
     "6925c691b75a45b3ba1b14b8957b846c": {
       "charged": 0,
       "day": "2026-12-01",
