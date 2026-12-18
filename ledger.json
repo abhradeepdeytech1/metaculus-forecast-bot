@@ -7883,6 +7883,18 @@
       "reserved": 0,
       "status": "ceiling"
     },
+    "b77b6579f0824fdeb7071eba0dba1ab8": {
+      "charged": 195010,
+      "day": "2026-12-18",
+      "days": [
+        "2026-12-18",
+        "2026-12-19"
+      ],
+      "kind": "anthropic:claude-opus-5-5",
+      "question": "live:47425",
+      "reserved": 195010,
+      "status": "pending"
+    },
     "b794303cfe944924b1ba34331f6867a9": {
       "charged": 0,
       "day": "2026-10-29",
