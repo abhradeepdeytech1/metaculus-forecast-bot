@@ -4779,6 +4779,18 @@
       "reserved": 191505,
       "status": "known"
     },
+    "7064e3b17d4f4b5c9cb7610b4110c21e": {
+      "charged": 100213,
+      "day": "2026-12-18",
+      "days": [
+        "2026-12-18",
+        "2026-12-19"
+      ],
+      "kind": "anthropic:claude-sonnet-5-5",
+      "question": "live:47424",
+      "reserved": 100213,
+      "status": "pending"
+    },
     "70b0910defc841a9b1642e2bff198cfa": {
       "charged": 42626,
       "day": "2026-11-14",
