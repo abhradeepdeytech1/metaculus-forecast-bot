@@ -11232,7 +11232,7 @@
       "at": "2026-12-18T11:15:39+00:00",
       "attempts": 1,
       "day": "2026-12-18",
-      "status": "claimed"
+      "status": "failed_before_submit"
     }
   },
   "version": 1
