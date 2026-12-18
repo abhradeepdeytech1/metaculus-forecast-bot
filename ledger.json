@@ -10922,6 +10922,12 @@
       "day": "2026-12-17",
       "status": "failed_before_submit"
     },
+    "live:47294": {
+      "at": "2026-12-18T05:07:05+00:00",
+      "attempts": 1,
+      "day": "2026-12-18",
+      "status": "claimed"
+    },
     "live:47333": {
       "at": "2026-12-14T10:16:46+00:00",
       "attempts": 1,
