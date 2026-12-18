@@ -5312,13 +5312,12 @@
       "charged": 0,
       "day": "2026-12-18",
       "days": [
-        "2026-12-18",
-        "2026-12-19"
+        "2026-12-18"
       ],
       "kind": "asknews:news knowledge",
       "question": "live:47424",
       "reserved": 0,
-      "status": "pending"
+      "status": "ceiling"
     },
     "7ef4a47d137b46618637fdc48faeb55c": {
       "charged": 17189,
