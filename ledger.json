@@ -5308,6 +5308,18 @@
       "reserved": 0,
       "status": "ceiling"
     },
+    "7ec4337835414f019f6976a2c1669c0a": {
+      "charged": 0,
+      "day": "2026-12-18",
+      "days": [
+        "2026-12-18",
+        "2026-12-19"
+      ],
+      "kind": "asknews:news knowledge",
+      "question": "live:47424",
+      "reserved": 0,
+      "status": "pending"
+    },
     "7ef4a47d137b46618637fdc48faeb55c": {
       "charged": 17189,
       "day": "2026-11-01",
