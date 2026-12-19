@@ -823,13 +823,12 @@
       "charged": 0,
       "day": "2026-12-19",
       "days": [
-        "2026-12-19",
-        "2026-12-20"
+        "2026-12-19"
       ],
       "kind": "asknews:latest news",
       "question": "live:47296",
       "reserved": 0,
-      "status": "pending"
+      "status": "ceiling"
     },
     "134263257cb8480b880fba98ebce8d4e": {
       "charged": 0,
