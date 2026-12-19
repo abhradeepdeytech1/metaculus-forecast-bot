@@ -5915,13 +5915,12 @@
       "charged": 0,
       "day": "2026-12-19",
       "days": [
-        "2026-12-19",
-        "2026-12-20"
+        "2026-12-19"
       ],
       "kind": "asknews:news knowledge",
       "question": "live:47296",
       "reserved": 0,
-      "status": "pending"
+      "status": "ceiling"
     },
     "8903e6d9ff5d427184ce84eec7a0a178": {
       "charged": 7566,
