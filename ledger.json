@@ -11633,6 +11633,12 @@
       "attempts": 1,
       "day": "2026-12-18",
       "status": "failed_before_submit"
+    },
+    "live:47498": {
+      "at": "2026-12-24T17:28:10+00:00",
+      "attempts": 1,
+      "day": "2026-12-24",
+      "status": "claimed"
     }
   },
   "version": 1
