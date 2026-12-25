@@ -587,6 +587,18 @@
       "reserved": 187465,
       "status": "pending"
     },
+    "0e226391186c4deda96261913881c419": {
+      "charged": 0,
+      "day": "2026-12-25",
+      "days": [
+        "2026-12-25",
+        "2026-12-26"
+      ],
+      "kind": "asknews:news knowledge",
+      "question": "live:47503",
+      "reserved": 0,
+      "status": "pending"
+    },
     "0e5d16c2464247a79a862885e317cfc5": {
       "charged": 5730,
       "day": "2026-11-16",
