@@ -11832,7 +11832,7 @@
       "at": "2026-12-25T02:41:14+00:00",
       "attempts": 1,
       "day": "2026-12-25",
-      "status": "claimed"
+      "status": "failed_before_submit"
     }
   },
   "version": 1
