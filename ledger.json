@@ -12033,6 +12033,12 @@
       "attempts": 1,
       "day": "2026-12-28",
       "status": "failed_before_submit"
+    },
+    "live:47595": {
+      "at": "2026-12-28T07:59:05+00:00",
+      "attempts": 1,
+      "day": "2026-12-28",
+      "status": "claimed"
     }
   },
   "version": 1
