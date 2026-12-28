@@ -12332,7 +12332,7 @@
       "at": "2026-12-28T07:59:41+00:00",
       "attempts": 1,
       "day": "2026-12-28",
-      "status": "claimed"
+      "status": "failed_before_submit"
     }
   },
   "version": 1
