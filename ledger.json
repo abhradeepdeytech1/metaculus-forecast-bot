@@ -8848,13 +8848,12 @@
       "charged": 0,
       "day": "2026-12-28",
       "days": [
-        "2026-12-28",
-        "2026-12-29"
+        "2026-12-28"
       ],
       "kind": "asknews:latest news",
       "question": "live:47597",
       "reserved": 0,
-      "status": "pending"
+      "status": "ceiling"
     },
     "c2ccd8b8108e4e2ead0a63e57d9f3f21": {
       "charged": 11542,
