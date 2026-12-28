@@ -11933,6 +11933,12 @@
       "attempts": 1,
       "day": "2026-12-25",
       "status": "failed_before_submit"
+    },
+    "live:47587": {
+      "at": "2026-12-28T00:59:05+00:00",
+      "attempts": 1,
+      "day": "2026-12-28",
+      "status": "claimed"
     }
   },
   "version": 1
