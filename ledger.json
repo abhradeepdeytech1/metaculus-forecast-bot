@@ -1981,13 +1981,12 @@
       "charged": 0,
       "day": "2026-12-28",
       "days": [
-        "2026-12-28",
-        "2026-12-29"
+        "2026-12-28"
       ],
       "kind": "asknews:news knowledge",
       "question": "live:47604",
       "reserved": 0,
-      "status": "pending"
+      "status": "ceiling"
     },
     "284f4647a8dd42cdbc63db09faa23c75": {
       "charged": 0,
