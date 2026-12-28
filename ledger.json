@@ -5761,6 +5761,18 @@
       "reserved": 191535,
       "status": "known"
     },
+    "7bb75fd1185b47c0a74e0f256ea40a41": {
+      "charged": 197870,
+      "day": "2026-12-28",
+      "days": [
+        "2026-12-28",
+        "2026-12-29"
+      ],
+      "kind": "anthropic:claude-opus-5-5",
+      "question": "live:47604",
+      "reserved": 197870,
+      "status": "pending"
+    },
     "7bd1eb254d4d4da38553865c56f955f5": {
       "charged": 97520,
       "day": "2026-12-18",
