@@ -12833,6 +12833,12 @@
       "attempts": 1,
       "day": "2026-12-28",
       "status": "failed_before_submit"
+    },
+    "live:47620": {
+      "at": "2026-12-28T18:55:11+00:00",
+      "attempts": 1,
+      "day": "2026-12-28",
+      "status": "claimed"
     }
   },
   "version": 1
