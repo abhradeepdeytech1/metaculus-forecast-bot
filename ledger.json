@@ -3811,13 +3811,12 @@
       "charged": 0,
       "day": "2026-12-28",
       "days": [
-        "2026-12-28",
-        "2026-12-29"
+        "2026-12-28"
       ],
       "kind": "asknews:news knowledge",
       "question": "live:47587",
       "reserved": 0,
-      "status": "pending"
+      "status": "ceiling"
     },
     "570b790fbac04edb9a94f1404f874f01": {
       "charged": 5578,
