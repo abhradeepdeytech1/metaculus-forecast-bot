@@ -4131,13 +4131,12 @@
       "charged": 0,
       "day": "2026-12-28",
       "days": [
-        "2026-12-28",
-        "2026-12-29"
+        "2026-12-28"
       ],
       "kind": "asknews:latest news",
       "question": "live:47599",
       "reserved": 0,
-      "status": "pending"
+      "status": "ceiling"
     },
     "5a7eab8eeb434663a1b269022e337d43": {
       "charged": 4839,
