@@ -10655,6 +10655,18 @@
       "reserved": 92870,
       "status": "known"
     },
+    "f090ee90bae4402b9451f6d488e3237d": {
+      "charged": 0,
+      "day": "2026-12-28",
+      "days": [
+        "2026-12-28",
+        "2026-12-29"
+      ],
+      "kind": "asknews:latest news",
+      "question": "live:47587",
+      "reserved": 0,
+      "status": "pending"
+    },
     "f0a78020566a46c0a82859df128e87e2": {
       "charged": 21656,
       "day": "2026-11-04",
