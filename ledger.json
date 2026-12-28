@@ -5731,13 +5731,12 @@
       "charged": 0,
       "day": "2026-12-28",
       "days": [
-        "2026-12-28",
-        "2026-12-29"
+        "2026-12-28"
       ],
       "kind": "asknews:news knowledge",
       "question": "live:47598",
       "reserved": 0,
-      "status": "pending"
+      "status": "ceiling"
     },
     "8158f0398b7f4eb4a4b371809380ded7": {
       "charged": 6745,
